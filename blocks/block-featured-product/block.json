@@ -1,0 +1,18 @@
+{
+    "name": "acf/featured-product",
+    "title": "Featured Product (ACF Block)",
+    "description": "Featured product block",
+    "category": "formatting",
+    "icon": "admin-comments",
+    "keywords": ["featured-product", "featured"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "template.php"
+    },
+    "supports": {
+        "anchor": true,
+        "jsx": true,
+        "color": true
+    },
+    "align": "full"
+}

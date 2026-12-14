@@ -1,0 +1,23 @@
+.inline-video--container {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    // height: 85dvh;
+    @include mq(mq-land) {
+        height: calc( ( 100vw - (var(--pad-R) * 2 ) ) * (9/16) );
+    }
+    @include mq(mq-UW-UP) {
+        max-height: 100vh;
+        max-height: 100dvh;
+    }
+
+
+    .inline-video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}

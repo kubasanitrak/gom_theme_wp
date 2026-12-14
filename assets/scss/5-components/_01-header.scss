@@ -1,0 +1,50 @@
+.hotspot {
+	position: absolute;
+}
+.site-url-btn,
+.menu-toggle-btn {
+	cursor: pointer;
+	bottom: 0;
+	@include mq(mq-touch) {
+		height: calc(var(--touch-S) * 2);
+	}
+	@include mq(mq-mouse) {
+		height: calc(var(--touch-S) * 4);
+	}
+	background-color: transparent;
+	z-index: 10;
+}
+.site-url-btn {
+	left: 0;
+	width: 50%;
+// background-color: hsla(180,150%,50%, 0.25);
+}
+.menu-toggle-btn {
+	width: calc(50% + (#{$ham-W} * .5));
+	right: 0;
+	@include mq(mq-land-L-UP) {
+		width: calc( 100% - (var(--fscreen-R) * 5) - 9rem);
+	}
+	@include mq(mq-iPad-port) {
+		width: calc( 100% - (var(--fscreen-R) * 5) - 9rem);
+	}
+// background-color: hsla(120,100%,50%, 0.25);
+}
+.header {
+	width: 100%;
+	padding: calc(var(--fscreen-T) * 3) 0 var(--pad-T);
+	@include mq(mq-land) {
+		padding: calc(var(--fscreen-T) * 3) 0 calc(var(--fscreen-T) * 2.5);
+	}
+	text-transform: uppercase;
+	height: auto;
+	position: relative;
+	// position: sticky;
+	position: fixed;
+	z-index: 100;
+
+	top: 0;
+	left: 0;
+	right: 0;
+	background-color: var(--menu-bg);
+}

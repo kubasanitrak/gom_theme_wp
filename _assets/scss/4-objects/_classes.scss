@@ -1,0 +1,247 @@
+.clearfix { 
+	zoom: 1;
+	&:before, &:after { 
+		content: ""; display: block; height: 0; visibility: hidden; 
+	}
+	&:after { 
+		clear: both; 
+	}
+}
+
+.hidden {
+	display: none;
+	visibility: hidden;
+}
+
+.list-none >li {
+	list-style: none;
+}
+
+.floating-li>li {
+	display: inline;
+}
+
+.taR {
+	text-align: right;
+} 
+.taC {
+	text-align: center;
+}
+.taL {
+	text-align: left;
+}
+.w100{
+	width: 100%;
+}
+.h100{
+	height: 100%;
+}
+.abs{
+	position: absolute;
+}
+.fix{
+	position: fixed;
+}
+.pos-rel,
+.rel {
+	position: relative;
+}
+
+.abs-center {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.abs-center {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+.caps {
+	text-transform: uppercase;
+}
+
+.sticky {
+	position: sticky;
+	&-top {
+		top: 0;
+	}
+}
+.square {
+	aspect-ratio: 1 / 1 ;
+}
+.circ {
+	border-radius: 50%;
+}
+.flexcols {
+	display: flex;
+	flex-wrap: wrap;
+	.flexcols-item {
+		&--even_W {
+			width: clamp(5em, 6ch, 100px);
+		}
+	}
+}
+.valign-center {
+	justify-content: center;
+}
+.fill-color-contrast-high {
+	fill: var(--color-contrast-high);
+}
+.border-T,
+.border-B {
+	position: relative;
+}
+.border-T::before,
+.border-B::after {
+	content: "";
+	display: block;
+	background-color: var(--color-contrast-high);
+	position: absolute;
+	left: 0;
+	transform-origin: center;
+	// width: calc(100% + (var(--padL) * 2));
+	width: 100%;
+	height: $line-THICK;
+}
+.border-T::before {
+	top: 0;
+}
+.border-B::after {
+	bottom: 0;
+}
+
+.narrow {
+	// padding-right: calc(var(--pad-R) * 2.1);
+	// padding-left: calc(var(--pad-R) * 2.1);
+	padding-right: calc(var(--fscreen-R) * 2);
+	padding-left: calc(var(--fscreen-R) * 2);
+	@include mq(mq-land) {
+		padding-right: calc(var(--fscreen-R) * 5);
+		padding-left: calc(var(--fscreen-R) * 5);
+	}
+}
+
+.abs-link {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.mar-B-0 {
+	margin-bottom: 0;
+}
+.mar-T-0 {
+	margin-top: 0;
+}
+
+
+// $mawConfig: 10, 15, 20, 23, 25, 30, 40, 50, 60;
+.maw {
+	// @for $i from 1 through length($mawConfig) {
+	@for $i from 1 through 45 {
+		&-#{$i} {
+			@if $i <= 30  {
+				max-width: 80%;
+			} @else {
+				max-width: 90%;
+			}
+			@include mq(mq-land) {
+				max-width: #{$i}em;
+			}
+			@include mq(mq-iPad-port) {
+				max-width: 60%;
+			}
+		}
+	}
+}
+.min-H {
+	@for $a from 80 through 100 {
+		&_#{$a} {
+			@include mq(mq-land) {
+				min-height: #{$a}vh;
+				min-height: #{$a}dvh;
+			}
+		}
+	}
+}
+
+.left-indent {
+	@include mq(mq-land) {
+		margin-left: calc(var(--pad-R) * 5);
+	}
+}
+
+.mar-B {
+	// @for $i from 1 through length($mawConfig) {
+	@for $i from 1 through 20 {
+		&-#{$i} {
+			@include mq(mq-land) {
+				margin-bottom: #{$i}em;
+			}
+		}
+	}
+}
+
+.mar-T {
+	// @for $i from 1 through length($mawConfig) {
+	@for $i from 1 through 20 {
+		&-#{$i} {
+			@include mq(mq-iPad-port) {
+				margin-top: #{$i}em;
+			}
+			@include mq(mq-land) {
+				margin-top: #{$i}em;
+			}
+		}
+	}
+}
+.mar-block-E {
+	@for $i from 1 through 20 {
+		&-#{$i} {
+			margin-bottom: #{$i}em;
+		}
+	}
+}
+
+
+.mar-block-S {
+	@for $i from 1 through 20 {
+		&-#{$i} {
+			margin-top: #{$i}em;
+		}
+	}
+}
+
+.w {
+	// @for $i from 1 through length($mawConfig) {
+	@for $i from 1 through 20 {
+		&_#{$i} {
+			@include mq(mq-land) {
+				grid-column: span #{$i};
+			}
+		}
+	}
+}
+
+.desktop-hide {
+	display: initial;
+	visibility: visible;
+	@include mq(mq-land) {
+		display: none;
+		visibility: hidden;
+	}
+}
+.landscape-only {
+	display: none;
+	visibility: hidden;
+	@include mq(mq-land) {
+		display: block;
+		visibility: visible;
+	}
+}

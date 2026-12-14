@@ -1,0 +1,18 @@
+{
+    "name": "acf/featured-product-v2",
+    "title": "Featured Product v2 (ACF Block)",
+    "description": "Featured product block",
+    "category": "formatting",
+    "icon": "video-alt2",
+    "keywords": ["featured-product", "featured"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "template.php"
+    },
+    "supports": {
+        "anchor": true,
+        "jsx": true,
+        "color": true
+    },
+    "align": "full"
+}

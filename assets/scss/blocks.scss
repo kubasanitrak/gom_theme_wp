@@ -1,0 +1,62 @@
+@import '1-settings/_colors';
+@import '1-settings/_vars';
+// @import '1-settings/_custom-ff';
+
+@import '1-tools/_mixins';
+
+// @import '2-generic/_body';
+// @import '2-generic/_box-model';
+// @import '2-generic/_reset';
+// @import '2-generic/_type';
+// 
+// @import '3-elements/_0-a';
+// @import '3-elements/_0-table';
+// @import '3-elements/_0-ul';
+// @import '3-elements/_1-button';
+// @import '3-elements/_1-form';
+// @import '3-elements/_2-headlines';
+// @import '3-elements/_2-sub-sup';
+
+// @import '4-objects/_classes';
+// @import '4-objects/_lazyloading';
+// @import '4-objects/_svg';
+// @import '4-objects/_video-embed';
+
+
+// @import '5-components/_01-header';
+// @import '5-components/_02-logo';
+// @import '5-components/_03.01-menu';
+// @import '5-components/_03.02-hamburger';
+// @import '5-components/_04-subnav';
+// @import '5-components/_05-content';
+// @import '5-components/_06-footer';
+// @import '5-components/_07-search';
+// @import '5-components/_00-css3-transforms.scss';
+
+// @import '5-components/_05.1-overline';
+
+
+.row {
+	// &,
+	// .acf-innerblocks-container {
+	// 	display: flex;
+	// 	gap: var(--gap);
+
+	// 	flex: 1 0 100%;
+	// }
+}
+
+.acf-innerblocks-container {
+	width: 100%;
+}
+
+$f_basis: 10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,55,60,65,70,75,80,85,90,95,100;
+.row--item---width {
+	@for $i from 1 through length($f_basis) {
+		&_#{nth($f_basis, $i)} {
+			@include mq(mq-land) {
+				flex-basis: #{nth($f_basis, $i)}#{"%"};
+			}
+		}
+	}
+}

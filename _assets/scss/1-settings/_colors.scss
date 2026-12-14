@@ -1,0 +1,30 @@
+$body-C: #000;
+$body-BGR: #F2F2F0;
+
+$active-C: #000;
+
+:root, [data-theme="default"] {
+	--GOM-CHU: #F3E7CF; //BEIGE
+	--GOM-NYI-MA: #E6B83B; //YELLOW
+	--GOM-RGYAL-MO: #2D3240; //NAVY
+	--GOM-RGYAL-PO: #6C4027; //BROWN
+	--GOM-RLUNG: #CBA272; //SIENA
+	--GOM-LIGHT-GREY: #C3C3C3;
+	--GOM-Off-white: #E4E1D4; //E4E1D4
+	--GOM-BLACK: #000000;
+
+	// --white: #FFFFFF;
+	--white: var(--GOM-Off-white);
+	--black: var(--GOM-BLACK);
+	--gray1: var(--GOM-LIGHT-GREY);
+	// --gray2: hsla(0, 0%, 48%, 1);
+	// --gray3: hsla(0, 0%, 62%, 1);
+	// --gray4: hsla(0, 0%, 72%, 1);
+	--color-primary: var(--black);
+
+	/* color contrasts */
+	--color-bg: var(--white);
+	--menu-bg: transparent;
+	--color-contrast-high: var(--black);
+	--color-labels: var(--black);
+}

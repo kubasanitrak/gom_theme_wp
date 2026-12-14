@@ -1,0 +1,17 @@
+{
+    "name": "acf/custom-columns",
+    "title": "GOM Columns",
+    "description": "A custom columns content block.",
+    "category": "formatting",
+    "icon": "admin-comments",
+    "keywords": ["section", "container"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "BLOCK-custom-columns.php"
+    },
+    "supports": {
+        "anchor": true,
+        "jsx": true,
+        "color": true
+    }
+}

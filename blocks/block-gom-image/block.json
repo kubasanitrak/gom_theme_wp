@@ -1,0 +1,13 @@
+{
+    "name": "acf/gom-image",
+    "title": "GOM Image",
+    "description": "GOMImage Clip-path",
+    "category": "formatting",
+    "icon": "admin-comments",
+    "keywords": ["gom-image", "content image"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "BLOCK-gom-image.php"
+    },
+    "align": "full"
+}

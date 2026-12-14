@@ -1,0 +1,15 @@
+.logo-container {
+	position: absolute;
+	right: calc(var(--fscreen-R) * 3);
+	top: calc(var(--logo-W) * -.15);
+	.logo {
+		width: var(--logo-W);
+		.gom-part {
+		}
+	}
+	.gom-logo-part_top,
+	.gom-logo-part_bottom {
+			fill: var(--color-contrast-high);
+			// mix-blend-mode: color;
+	}
+}

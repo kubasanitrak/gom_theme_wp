@@ -1,0 +1,13 @@
+{
+    "name": "acf/custom-image",
+    "title": "Custom Image",
+    "description": "Image Clip-path",
+    "category": "formatting",
+    "icon": "admin-comments",
+    "keywords": ["custom-image", "custom image"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "BLOCK-custom-image.php"
+    },
+    "align": "full"
+}

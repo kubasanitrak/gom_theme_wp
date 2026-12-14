@@ -1,0 +1,111 @@
+.accordeon {
+    // margin-top: 1.36em;
+    // display: flex;
+    // flex-wrap: wrap;
+    position: relative;
+
+    @include mq(mq-land) {
+        // display: block;
+    }
+    // p
+    .accordeon-title {
+        // flex-grow: 1;
+        // flex-basis: 75%;
+    }
+    // input
+    .accord-checkbox {}
+    // label
+    .accordeon-label {
+        // flex-grow: .25;
+        position: absolute;
+        top: calc(var(--touch-S) * -.25);
+        left: 0;
+        width: 100%;
+        padding-right: 30%;
+        height: calc(var(--touch-S) * 1.0);
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        z-index: 2;
+        font-size: 0;
+        text-indent: -9999px;
+        cursor: pointer;
+
+        @include mq(mq-L-UP) {
+            display: none;
+            visibility: hidden;
+        }
+
+        span {
+            &::before {
+            }
+        }
+        // span
+        .btn-view-switch {}
+    }
+    // div
+    .accordeon-content {
+        width: 100%;
+    }
+
+    .accord-checkbox:checked ~ .accordeon-content {}
+}
+.btn-view-close,
+.btn-view-switch {
+    display: block;
+    position: relative;
+    width: calc(var(--btn-S) * 0.6);
+    height: calc(var(--btn-S) * 0.6);
+    @include mq(mq-land) {
+        width: var(--btn-S);
+        height: var(--btn-S);
+    }
+    cursor: pointer;
+
+    &::before,
+    &::after {
+        content: "";
+        display: block;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        background-color: var(--color-contrast-high);
+    }
+    &::before {
+        width: $plus-STROKE;
+        height: 100%;
+    }
+    &::after {
+        width: 100%;
+        height: $plus-STROKE;
+    }
+}
+.btn-view-close {
+    --rotate-int: 1;
+    &::before,
+    &::after {
+        transform: translate(-50%, -50%) rotate(calc(45deg * var(--rotate-int, 1))) scale(0, 0);
+        transition:
+            transform #{$dur}s 0.0s $cubic2;
+    }
+    &::before {
+    }
+    &::after {
+        // --rotate-int: -1;
+    }
+}
+.btn-view-switch {
+    &::before,
+    &::after {
+        transform: translate(-50%, -50%);
+        transition: transform #{$dur}s 0.0s $cubic2,
+                    height $global-transistion-duration $cubic;
+    }
+}
+
+.accord-checkbox:checked ~ .accordeon-label span::before {
+    transform: translate(-50%, -50%) rotate( 90deg );
+}
+.accord-checkbox:checked ~ .accordeon-label span::after {
+    // bottom: 0;
+}

@@ -1,0 +1,467 @@
+@import '1-settings/_colors';
+@import '1-settings/_vars';
+// @import '1-settings/_custom-ff';
+
+@import '1-tools/_mixins';
+
+// @import '2-generic/_body';
+// @import '2-generic/_box-model';
+// @import '2-generic/_reset';
+// @import '2-generic/_type';
+
+// @import '3-elements/_0-a';
+// @import '3-elements/_0-table';
+// @import '3-elements/_0-ul';
+// @import '3-elements/_1-button';
+// @import '3-elements/_1-form';
+// @import '3-elements/_2-headlines';
+// @import '3-elements/_2-sub-sup';
+
+// @import '4-objects/_classes';
+// @import '4-objects/_lazyloading';
+// @import '4-objects/_svg';
+// @import '4-objects/_video-embed';
+
+
+// @import '5-components/_01-header';
+// @import '5-components/_02-logo';
+// @import '5-components/_03.01-menu';
+
+// @import '5-components/_03.02-langswitch';
+// @import '5-components/_05-content';
+// @import '5-components/_06-footer';
+@import '5-components/_05.2-checkout';
+
+/*
+@media (max-width: 781px) {
+	.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column.column_circle {
+	    flex-basis: calc((100% - (var(--pad-R) * 1)) * 1/ 2)!important;
+	}
+}
+
+@media (min-width: 782px) {
+	.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column.pricelist-col_price {
+	    flex-basis: 8ch!important;
+	    flex-grow: 0;
+	}
+}
+
+.section-content .normal a,
+.text-link.normal a,
+a.text-link.normal {
+	text-transform: none!important;
+}
+
+.section {
+	* + .wp-block-image {
+		margin-top: calc(var(--pad-T) * 0.875);
+	}
+}
+
+
+.acf-line-top {
+  padding-bottom: 1px;
+}
+
+figure + .acf-line-top {
+  margin-top: calc(var(--pad-T)* 2.5);
+}
+
+h3 + figure.wp-block-embed {
+  margin-block-start: var(--pad-T);
+}
+
+.wp-post-image img {
+	margin-bottom: -5px;
+}
+
+:where(.wp-block-columns.is-layout-flex),
+:where(.wp-block-columns.is-layout-flex),
+:where(.is-layout-flex) {
+  gap: 0;
+  gap: var(--tile-gap);
+}
+.wp-block-columns {
+	&.wrap-on-portrait {
+		flex-wrap: wrap !important;
+		@include mq(mq-land) {
+			flex-wrap: nowrap;
+		}
+		@include mq(mq-iPad-port) {
+			flex-wrap: wrap !important;
+		}
+
+		.wp-block-column {
+			flex-basis: 100%;
+			@include mq(mq-land) {
+				flex-basis: 0;
+			}
+		}
+	}
+}
+*/
+
+.has-gray-background-color,
+.has-background {
+	* {
+		background-color: inherit;
+	}
+}
+
+
+.accordion-group-minimal .accordion-control::after,
+.accordion.open .accordion-control::after {
+  font-style: normal;
+}
+
+.wc-block-cart-items__header > * ,
+.wp-block-woocommerce-cart-order-summary-heading-block.wc-block-cart__totals-title,
+.wc-block-components-quantity-selector .wc-block-components-quantity-selector__input {
+	font-weight: normal !important;
+}
+
+.wc-block-components-shipping-calculator-address,
+.wc-block-components-form {
+	.wc-block-components-text-input input[type="email"]:focus,
+	.wc-block-components-text-input input[type="number"]:focus,
+	.wc-block-components-text-input input[type="password"]:focus,
+	.wc-block-components-text-input input[type="tel"]:focus,
+	.wc-block-components-text-input input[type="text"]:focus,
+	.wc-block-components-text-input input[type="url"]:focus,
+	.wc-block-checkout__add-note .wc-block-components-textarea:focus,
+	.wc-block-components-text-input input[type="email"]:focus-visible,
+	.wc-block-components-text-input input[type="number"]:focus-visible,
+	.wc-block-components-text-input input[type="password"]:focus-visible,
+	.wc-block-components-text-input input[type="tel"]:focus-visible,
+	.wc-block-components-text-input input[type="text"]:focus-visible,
+	.wc-block-components-text-input input[type="url"]:focus-visible,
+	.wc-block-components-text-input input[type="email"]:focus-within,
+	.wc-block-components-text-input input[type="number"]:focus-within,
+	.wc-block-components-text-input input[type="password"]:focus-within,
+	.wc-block-components-text-input input[type="tel"]:focus-within,
+	.wc-block-components-text-input input[type="text"]:focus-within,
+	.wc-block-components-text-input input[type="url"]:focus-within,
+	.wc-block-checkout__add-note .wc-block-components-textarea:focus-visible,
+	.wc-block-checkout__add-note .wc-block-components-textarea:focus-within,
+	.wc-block-components-text-input input[type="email"]:focus,
+	.wc-block-components-text-input input[type="number"]:focus,
+	.wc-block-components-text-input input[type="password"]:focus,
+	.wc-block-components-text-input input[type="tel"]:focus,
+	.wc-block-components-text-input input[type="text"]:focus,
+	.wc-block-components-text-input input[type="url"]:focus,
+	.wc-block-components-text-input input[type="email"]:focus,
+	.wc-block-components-text-input input[type="number"]:focus,
+	.wc-block-components-text-input input[type="password"]:focus,
+	.wc-block-components-text-input input[type="tel"]:focus,
+	.wc-block-components-text-input input[type="text"]:focus,
+	.wc-block-components-text-input input[type="url"]:focus,
+	.wc-block-components-form .wc-block-components-text-input input[type="email"]::focus-visible,
+	.wc-block-components-form .wc-block-components-text-input input[type="number"]::focus-visible,
+	.wc-block-components-form .wc-block-components-text-input input[type="password"]::focus-visible,
+	.wc-block-components-form .wc-block-components-text-input input[type="tel"]::focus-visible,
+	.wc-block-components-form .wc-block-components-text-input input[type="text"]::focus-visible,
+	.wc-block-components-form .wc-block-components-text-input input[type="url"]::focus-visible,
+	.wc-block-components-text-input input[type="email"]::focus-visible,
+	.wc-block-components-text-input input[type="number"]::focus-visible,
+	.wc-block-components-text-input input[type="password"]::focus-visible,
+	.wc-block-components-text-input input[type="tel"]::focus-visible,
+	.wc-block-components-text-input input[type="text"]::focus-visible,
+	.wc-block-components-text-input input[type="url"]::focus-visible {
+	  outline: 2px solid;
+	  outline-offset: 1px;
+	}
+}
+.wc-block-components-shipping-calculator-address,
+.wc-block-components-form {
+	.wc-blocks-components-select .wc-blocks-components-select__container,
+	.wc-block-components-text-input input[type="email"],
+	.wc-block-components-text-input input[type="number"],
+	.wc-block-components-text-input input[type="password"],
+	.wc-block-components-text-input input[type="tel"],
+	.wc-block-components-text-input input[type="text"],
+	.wc-block-components-text-input input[type="url"],
+	.wc-block-components-checkbox .wc-block-components-checkbox__input[type="checkbox"],
+	.wc-block-components-text-input .wc-block-components-text-input input[type="text"],
+	.wc-block-checkout__add-note .wc-block-components-textarea,
+	.wc-block-checkout__add-note .wc-block-components-textarea:focus,
+	.wc-block-components-checkbox .wc-block-components-checkbox__input[type="checkbox"]:checked,
+	.wc-block-components-checkbox .wc-block-components-checkbox__input[type="checkbox"]:focus,
+	.wc-block-components-text-input input[type="email"]:focus,
+	.wc-block-components-text-input input[type="number"]:focus,
+	.wc-block-components-text-input input[type="password"]:focus,
+	.wc-block-components-text-input input[type="tel"]:focus,
+	.wc-block-components-text-input input[type="text"]:focus,
+	.wc-block-components-text-input input[type="url"]:focus,
+	.wc-block-components-text-input input[type="email"]:focus-visible,
+	.wc-block-components-text-input input[type="number"]:focus-visible,
+	.wc-block-components-text-input input[type="password"]:focus-visible,
+	.wc-block-components-text-input input[type="tel"]:focus-visible,
+	.wc-block-components-text-input input[type="text"]:focus-visible,
+	.wc-block-components-text-input input[type="url"]:focus-visible,
+	.wc-block-components-text-input input[type="email"],
+	.wc-block-components-text-input input[type="number"],
+	.wc-block-components-text-input input[type="password"],
+	.wc-block-components-text-input input[type="tel"],
+	.wc-block-components-text-input input[type="text"],
+	.wc-block-components-text-input input[type="url"],
+	input[type="email"],
+	input[type="number"],
+	input[type="password"],
+	input[type="tel"],
+	input[type="text"],
+	.wc-block-components-text-input input[type="email"],
+	.wc-block-components-text-input input[type="number"],
+	.wc-block-components-text-input input[type="password"],
+	.wc-block-components-text-input input[type="tel"],
+	.wc-block-components-text-input input[type="text"],
+	.wc-block-components-text-input input[type="url"],
+	.wc-block-components-text-input input[type="email"]:focus,
+	.wc-block-components-text-input input[type="number"]:focus,
+	.wc-block-components-text-input input[type="password"]:focus,
+	.wc-block-components-text-input input[type="tel"]:focus,
+	.wc-block-components-text-input input[type="text"]:focus,
+	.wc-block-components-text-input input[type="url"]:focus,
+	.wc-block-components-text-input input[type="email"]:focus,
+	.wc-block-components-text-input input[type="number"]:focus,
+	.wc-block-components-text-input input[type="password"]:focus,
+	.wc-block-components-text-input input[type="tel"]:focus,
+	.wc-block-components-text-input input[type="text"]:focus,
+	.wc-block-components-text-input input[type="url"]:focus,
+	.wc-block-components-text-input input[type="email"]::focus-visible,
+	.wc-block-components-text-input input[type="number"]::focus-visible,
+	.wc-block-components-text-input input[type="password"]::focus-visible,
+	.wc-block-components-text-input input[type="tel"]::focus-visible,
+	.wc-block-components-text-input input[type="text"]::focus-visible,
+	.wc-block-components-text-input input[type="url"]::focus-visible,
+	.wc-block-components-text-input input[type="email"]::focus-visible,
+	.wc-block-components-text-input input[type="number"]::focus-visible,
+	.wc-block-components-text-input input[type="password"]::focus-visible,
+	.wc-block-components-text-input input[type="tel"]::focus-visible,
+	.wc-block-components-text-input input[type="text"]::focus-visible,
+	.wc-block-components-text-input input[type="url"]::focus-visible {
+	  background: transparent;
+	  background-color: transparent;
+	}
+}
+
+
+.wc-block-components-form .wc-block-components-text-input input[type="email"],
+.wc-block-components-form .wc-block-components-text-input input[type="number"],
+.wc-block-components-form .wc-block-components-text-input input[type="password"],
+.wc-block-components-form .wc-block-components-text-input input[type="tel"],
+.wc-block-components-form .wc-block-components-text-input input[type="text"],
+.wc-block-components-form .wc-block-components-text-input input[type="url"],
+.wc-block-components-text-input input[type="email"],
+.wc-block-components-text-input input[type="number"],
+.wc-block-components-text-input input[type="password"],
+.wc-block-components-text-input input[type="tel"],
+.wc-block-components-text-input input[type="text"],
+.wc-block-components-text-input input[type="url"] {
+  background-color: transparent;
+	&:focus {
+	  background-color: transparent;
+	  outline: 2px solid;
+	  outline-offset: 2px;
+	}
+}
+.wc-blocks-components-select .wc-blocks-components-select__container {
+  background: transparent;
+}
+
+
+body:not(.woocommerce-block-theme-has-button-styles) .wc-block-components-button:not(.is-link):focus {
+  outline: 2px solid var(--black);
+  outline-offset: 2px;
+  box-shadow: none;
+  background-color: var(--black, #000);
+  color: var(--GOM-LIGHT-GREY);
+  border: none;
+  border-radius: var(--input-rad, 4px);
+}
+.wc-block-components-panel__button {
+	&:focus,
+	&:focus-visible {
+		outline: none;
+	}
+	::selection {
+		background: transparent;
+	}
+}
+
+
+
+.wc-block-components-button.wc-block-components-checkout-place-order-button,
+.wc-block-cart__submit-container > .wc-block-components-button.wc-block-cart__submit-button,
+.wc-block-components-button:not(.is-link).outlined:not(:focus) {
+  box-shadow: none;
+  background-color: var(--black, #000);
+  color: var(--GOM-LIGHT-GREY);
+  border: none;
+  border-radius: 4px;
+}
+
+.section-columns-grid--item {
+	&,
+	.wp-block-columns {
+		p + p {
+			margin-top: 1.36em;
+		}
+	}
+}
+
+.added_to_cart.wc-forward {
+	display: block;
+	padding-top: calc(var(--pad-T) * .5);
+}
+
+[data-theme],
+[data-theme="default"] {
+input {
+		--color-bg: transparent;
+		background-color: transparent;
+	}
+}
+
+ #l1 { counter-reset: c1 1; }
+ #l1> li>*:first-child:before {counter-increment: c1; content: counter(c1, decimal)". ";     }
+ #l1> li:first-child>*:first-child:before {counter-increment: c1 0;  }
+ #l2 { counter-reset: c2 1; }
+ #l2> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l2> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l3 { counter-reset: c2 1; }
+ #l3> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l3> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l4 { counter-reset: c2 1; }
+ #l4> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l4> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l5 { counter-reset: c3 1; }
+ #l5> li>*:first-child:before {counter-increment: c3; content: counter(c1, decimal)"."counter(c2, decimal)"."counter(c3, decimal)". ";     }
+ #l5> li:first-child>*:first-child:before {counter-increment: c3 0;  }
+ #l6 { counter-reset: c2 1; }
+ #l6> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l6> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l7 { counter-reset: c3 1; }
+ #l7> li>*:first-child:before {counter-increment: c3; content: counter(c1, decimal)"."counter(c2, decimal)"."counter(c3, decimal)". ";     }
+ #l7> li:first-child>*:first-child:before {counter-increment: c3 0;  }
+ #l8 { counter-reset: c2 1; }
+ #l8> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l8> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l9 { counter-reset: c2 1; }
+ #l9> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l9> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l10 { counter-reset: c2 1; }
+ #l10> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l10> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l11 { counter-reset: c2 1; }
+ #l11> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l11> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l12 { counter-reset: c2 1; }
+ #l12> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l12> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l13 { counter-reset: c2 1; }
+ #l13> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l13> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l14 { counter-reset: c2 1; }
+ #l14> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l14> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l15 { counter-reset: c2 1; }
+ #l15> li>*:first-child:before {counter-increment: c2; content: counter(c1, decimal)"."counter(c2, decimal)". ";     }
+ #l15> li:first-child>*:first-child:before {counter-increment: c2 0;  }
+ #l16> li>*:first-child:before {content: "- ";     }
+
+
+.woocommerce, 
+.woocommerce-page {
+	img {
+	  height: auto;
+		max-width: 100%;
+	  &.tzas-label-img,
+	  &.tppl-label-img {
+		  // max-width: var(--touch-S) !important;
+		  max-width: var(--touch-S);
+		}
+
+		&.toret-tppl-label-img-select,
+		&.tdpd-label-img-select {
+		  // max-width: calc(var(--touch-S) * 3) !important;
+		  max-width: calc(var(--touch-S) * 3);
+		}
+		&.tdpd-label-img-select,
+		&.tdpd-label-img {
+			mix-blend-mode: multiply;
+		}
+		&.tdpd-label-img {
+			vertical-align: middle;
+			width: auto;
+			height: var(--touch-S);
+			margin-right: 5px;
+		}
+	}
+	.wrapper-pickup_store {
+	  display: none;
+	  visibility: hidden;
+	}
+	.wc_payment_method,
+	.wc_payment_method,
+	.gopay_select {
+		img {
+			height: calc(var(--touch-S) * 1.5);
+			mix-blend-mode: multiply;
+		}
+	}
+}
+.woocommerce-shipping-methods li {
+	position: relative;
+	padding-left: 2.5rem;
+}
+.woocommerce-shipping-methods li input[type="radio"],
+.wc-block-components-radio-control .wc-block-components-radio-control__input {
+  appearance: none;
+  background: transparent;
+  border: 1px solid rgba(25,23,17,.48);
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-block;
+  height: 1.5em;
+  left: 16px;
+  margin: inherit;
+  min-height: 24px;
+  min-width: 24px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-45%);
+  width: 1.5em;
+  &:checked::before {
+		background: #000;
+		border-radius: 50%;
+		content: "";
+		display: block;
+		height: .75em;
+		left: 50%;
+		margin: 0;
+		min-height: 12px;
+		min-width: 12px;
+		position: absolute;
+		top: 50%;
+		transform: translate(-50%,-50%);
+		width: .75em;
+  }
+}
+.woocommerce-shipping-methods li input[type="radio"] {
+	left: 0;
+}
+
+.woocommerce-terms-and-conditions .section-content--policy ol {
+	display: block;
+	li {
+		margin-bottom: var(--pad-T);
+	}
+}
+// .single_variation_wrap {
+	p.stock {
+		margin-bottom: calc(var(--pad-T) * .5)!important;
+		&.in-stock {}
+	}
+// }
+
+

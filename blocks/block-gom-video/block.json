@@ -1,0 +1,13 @@
+{
+    "name": "acf/gom-video",
+    "title": "GOM Video",
+    "description": "GOMVideo",
+    "category": "formatting",
+    "icon": "video-alt2",
+    "keywords": ["gom-video", "inline video"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "template.php"
+    },
+    "align": "full"
+}

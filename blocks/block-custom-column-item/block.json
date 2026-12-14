@@ -1,0 +1,17 @@
+{
+    "name": "acf/custom-column-item",
+    "title": "GOM Column Item",
+    "description": "A custom columns item.",
+    "category": "formatting",
+    "icon": "admin-comments",
+    "keywords": ["column", "col item"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "BLOCK-custom-column-item.php"
+    },
+    "supports": {
+        "anchor": true,
+        "jsx": true,
+        "color": true
+    }
+}

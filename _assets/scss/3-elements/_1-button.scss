@@ -1,0 +1,39 @@
+.btn,
+button {
+	justify-content: center;
+	align-items: center;
+	display: inline-flex;
+	border-radius: $btn-RADIUS;
+	background-image: none;
+	text-shadow: 0 0;
+	box-shadow: none;
+	color: var(--color-contrast-high);
+	border: $line-THICK solid var(--color-contrast-high);
+	background: transparent;
+	background-color: transparent;
+	padding: calc(var(--pad-T) * .35) 0;
+	text-transform: uppercase;
+	font-size: $fz-PLAIN;
+	width: 100%;
+	line-height: 100%;
+	cursor: pointer;
+	&:hover {
+		background-color: var(--color-contrast-high);
+		color: var(--color-bg);
+	}
+
+	&:active,
+	&:focus,
+	&:focus-visible,
+	&:focus-within {
+		// outline: 0;
+	}
+	&:hover {
+		cursor: pointer;
+	}
+
+	&.outline {
+		background-color: transparent;
+		border: $line-THICK solid var(--color-contrast-high, #000);
+	}
+}

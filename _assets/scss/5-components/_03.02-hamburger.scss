@@ -1,0 +1,58 @@
+.hamburger-icon {
+	display: block;
+	position: absolute;
+	z-index: 2;
+	overflow: hidden;
+	width: $ham-W;
+	height: $ham-H;
+	cursor: pointer;
+
+	border-top: $ham-BAR_STROKE solid var(--color-contrast-high);
+	left: 0;
+	bottom: 40%;
+	transform: translateY(25%);
+	
+	@include mq(mq-land) {
+		bottom: calc(var(--fscreen-T) * 3.2);
+	}
+	@include mq(mq-iPad-port) {
+		bottom: 50%;
+	}
+	
+	&::before,
+	&::after {
+		content: "";
+		display: block;
+		position: absolute;
+		left: 0;
+		width: 100%;
+		height: $ham-BAR_STROKE;
+		background-color: var(--color-contrast-high);
+		z-index: 2;
+	}
+}
+
+.hamburger-icon::before {
+	top: $ham-BAR_SPACE;
+}
+
+.hamburger-icon::after{
+	bottom: 0;
+}
+
+/* active state, i.e. menu open */
+
+
+
+.nav-switch[type=checkbox]:checked ~ label .hamburger-icon {
+	// background: none;
+	// opacity: 0;
+
+	&::before {
+		// top: 0;
+	}
+
+	&::after {
+		// bottom: 0;
+	}
+}
