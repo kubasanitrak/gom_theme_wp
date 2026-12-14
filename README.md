@@ -1,0 +1,1 @@
+# gom_theme_wp
