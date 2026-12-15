@@ -38,6 +38,7 @@ get_header( 'shop' ); ?>
 
 			<?php 
 				$PRODUCT_ID =  get_the_ID();
+				$PRODUCT_NAME = get_the_title();
 			?>
 
 <?php
@@ -63,16 +64,19 @@ get_header( 'shop' ); ?>
 	<div class="<?php echo $CLS; ?>" id="header_img_ID" style="--ratio-land:378/243; --ratio-port: 40/55;">
 
 	    <?php 
+			$NOSCRIPT_IMGS = '';
 			foreach( $IMGS as $row ) :
 				$image_ID = $row['header_img_item'];
 				$img_src = wp_get_attachment_image_url( $image_ID, 'medium' );
 				$img_srcset = wp_get_attachment_image_srcset( $image_ID, 'full' );
 		?>
-				<img class="proj-list--item_img lazyload" data-srcset="<?php echo esc_attr( $img_srcset ); ?>" data-src="<?php echo esc_url( $img_src ); ?>" data-sizes="auto" alt="">
-	        <!-- wp_get_attachment_image( $image_ID, 'full' ); -->
+				<?php $img_alt = gom_img_alt( $image_ID, $PRODUCT_NAME ); ?>
+				<img class="proj-list--item_img lazyload" data-srcset="<?php echo esc_attr( $img_srcset ); ?>" data-src="<?php echo esc_url( $img_src ); ?>" data-sizes="auto" alt="<?php echo esc_attr( $img_alt ); ?>">
+				<?php $NOSCRIPT_IMGS .= gom_img_noscript( $image_ID, $img_alt ); ?>
 		<?php 
 		    endforeach;
 		?>
+		<?php echo $NOSCRIPT_IMGS; // after all <img>: keeps img:nth-child() slideshow intact ?>
 	</div>
 
 <?php
@@ -257,15 +261,19 @@ get_header( 'shop' ); ?>
 	<div class="<?php echo $CLS_COL_L; ?>" id="" style="--ratio-land:653/1014; --ratio-port: 381/572;">
 
 	    <?php 
+			$NOSCRIPT_IMGS = '';
 			foreach( $IMGS as $img ) :
 				$image_ID = $img['col_left_img_item'];
 				$img_src = wp_get_attachment_image_url( $image_ID, 'medium' );
 				$img_srcset = wp_get_attachment_image_srcset( $image_ID, 'full' );
+				$img_alt = gom_img_alt( $image_ID, $PRODUCT_NAME );
 		?>
-				<img class="proj-list--item_img lazyload" data-srcset="<?php echo esc_attr( $img_srcset ); ?>" data-src="<?php echo esc_url( $img_src ); ?>" data-sizes="auto" alt="">
+				<img class="proj-list--item_img lazyload" data-srcset="<?php echo esc_attr( $img_srcset ); ?>" data-src="<?php echo esc_url( $img_src ); ?>" data-sizes="auto" alt="<?php echo esc_attr( $img_alt ); ?>">
+				<?php $NOSCRIPT_IMGS .= gom_img_noscript( $image_ID, $img_alt ); ?>
 		<?php 
 		    endforeach;
 		?>
+		<?php echo $NOSCRIPT_IMGS; // after all <img>: keeps img:nth-child() slideshow intact ?>
 	</div>
 
 <?php
@@ -292,15 +300,19 @@ get_header( 'shop' ); ?>
 	<div class="<?php echo $CLS_COL_R; ?>" id="variant_imgID" style="--ratio-land:653/1014; --ratio-port: 381/572;">
 
 	    <?php 
+			$NOSCRIPT_IMGS = '';
 			foreach( $IMGS as $img ) :
 				$image_ID = $img['col_right_img_item'];
 				$img_src = wp_get_attachment_image_url( $image_ID, 'medium' );
 				$img_srcset = wp_get_attachment_image_srcset( $image_ID, 'full' );
+				$img_alt = gom_img_alt( $image_ID, $PRODUCT_NAME );
 		?>
-				<img id="main-variant-image" class="proj-list--item_img lazyload" data-srcset="<?php echo esc_attr( $img_srcset ); ?>" data-src="<?php echo esc_url( $img_src ); ?>" data-sizes="auto" alt="">
+				<img id="main-variant-image" class="proj-list--item_img lazyload" data-srcset="<?php echo esc_attr( $img_srcset ); ?>" data-src="<?php echo esc_url( $img_src ); ?>" data-sizes="auto" alt="<?php echo esc_attr( $img_alt ); ?>">
+				<?php $NOSCRIPT_IMGS .= gom_img_noscript( $image_ID, $img_alt ); ?>
 		<?php 
 		    endforeach;
 		?>
+		<?php echo $NOSCRIPT_IMGS; // after all <img>: keeps img:nth-child() slideshow intact ?>
 	</div>
 
 <?php

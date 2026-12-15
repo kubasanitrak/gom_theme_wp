@@ -21,4 +21,5 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-the_title( '<h2 class="taC caps">', '</h2>' );
+// H1 styled as H2 (.h2 keeps the original size).
+the_title( '<h1 class="taC caps h2">', '</h1>' );

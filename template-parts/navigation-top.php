@@ -45,7 +45,11 @@ endif;
             ) ); ?>
 		</div>
 		<div class="menu-row menu-row--static">
-			<h1 class="site-title caps">Gom Perfumes</h1>
+			<?php
+				// Product pages have their own H1 (product name); elsewhere the brand is the H1.
+				$SITE_TITLE_TAG = is_singular( 'product' ) ? 'p' : 'h1';
+			?>
+			<<?php echo $SITE_TITLE_TAG; ?> class="site-title caps">Gom Perfumes</<?php echo $SITE_TITLE_TAG; ?>>
 			<div class="logo-container">
 				<div class="logo svg-container" style="--aspect-ratio:1/2;">
 					<svg xmlns="http://www.w3.org/2000/svg" id="gom-icon" viewBox="0 0 500 1000">
@@ -54,7 +58,7 @@ endif;
 					</svg>
 				</div> <!-- END DIV CLASS HEADER -->
 			</div>
-			<h1 class="site-title close-label caps">Zavřít</h1>
+			<p class="site-title close-label caps" aria-hidden="true"><?php echo ( function_exists( 'gom_seo_lang' ) && 'en' === gom_seo_lang() ) ? 'Close' : 'Zavřít'; ?></p>
 		</div>
 	</div>
 </div>			

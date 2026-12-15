@@ -5,17 +5,11 @@
 <meta charset="<?php bloginfo( 'charset' ); ?>" />
 <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1">
 
-<meta name="robots" content= "index, follow">
 <meta name="author" content="Jakub Sanitrák<=>kubaS">
 <meta name="twitter:card"       content="summary_large_image" >
 <meta name="twitter:site"       content="@KSanitrak" >
 <meta name="twitter:creator"    content="@KSanitrak" >
-<meta property="og:title" content="<?php echo get_bloginfo( 'name' ); ?>" />
-<meta property="og:site_name" content="<?php echo get_bloginfo( 'name' ); ?>" />
-<meta property="og:url" content="" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:image" content="<?php echo get_template_directory_uri(); ?>/og-image.png" />
+<?php /* description, og:* and JSON-LD are output in wp_head() by inc/seo.php */ ?>
 
 
 <link href="<?php echo get_template_directory_uri(); ?>/assets/apple-touch-icon.png" rel="apple-touch-icon">
@@ -45,6 +39,8 @@
 	@media screen and (orientation:landscape) {[style*="--ratio-land"] {display: flex; aspect-ratio: var(--ratio-land); > * {width: 100%; height: 100%; object-fit: cover; } } }
 
 	.hotspot:focus, .hotspot:focus-visible, .hotspot:focus-within, .hotspot:active { outline: none; }
+	/* .site-title can be <h1> or <p> (SEO): keep heading line-height for both */
+	.site-title { line-height: 1.21364em; }
 	/* LOADING */
 	/*
 			.js .wrapper.loading:after,.js .wrapper.loading:before{content:"";position:fixed;z-index:100000}.js .wrapper.loading:before{top:0;left:0;width:100%;height:100%;background:#fff}.js .wrapper.loading:after{top:50%;left:50%;width:60px;height:60px;margin:-30px 0 0 -30px;pointer-events:none;border-radius:50%;opacity:.5;background:#000;-webkit-animation:loaderAnim .7s linear infinite alternate forwards;animation:loaderAnim .7s linear infinite alternate forwards}.js .wrapper.loaded:after,.js .wrapper.loaded:before{opacity:0;z-index:-100000;transform:opacity .2s,z-index .2s}@-webkit-keyframes loaderAnim{to{opacity:1;transform:scale3d(.65,.65,1)}}@keyframes loaderAnim{to{opacity:1;transform:scale3d(.65,.65,1)}}

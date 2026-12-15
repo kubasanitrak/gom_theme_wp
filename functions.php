@@ -1,4 +1,7 @@
 <?php
+// SEO, structured data, AI-search helpers.
+require_once get_template_directory() . '/inc/seo.php';
+
 add_action( 'after_setup_theme', 'gom_theme_wp_setup' );
 function gom_theme_wp_setup() {
 	load_theme_textdomain( 'gom_theme_wp', get_template_directory() . '/languages' );
