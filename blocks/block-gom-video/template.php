@@ -8,7 +8,6 @@
 ?>
 <?php
 /*
-
 has portrait variant
     nice to have - necháme na později
     má portrait variantu?
@@ -57,11 +56,6 @@ has portrait variant
     if( $VIDEOS ) :
     
 ?>
-<!-- 
-<div class="section section-full-width section--hero fixed toned">
-    <video lazyload playsinline autoplay muted loop poster="<?php echo esc_attr( $VIDEOPOSTER_SRC ); ?>" id="bgvidID" class="playing web-video lazyload autoplay-anim inline-video" data-videosrc_portrait="MYLIFT-loop_SQ25sec" data-videosrc="video/MYLIFT-loop_HD25sec"> </video>
-</div> 
--->
 
 <div class="<?php echo esc_attr( $classes ); ?>" >
         <?php 
